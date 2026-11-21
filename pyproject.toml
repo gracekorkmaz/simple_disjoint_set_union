@@ -1,0 +1,14 @@
+[project]
+name = "simple-disjoint-set-union"
+version = "0.1.0"
+description = "Tracks which integers 0 to n-1 belong to the same group, with fast merging and lookup."
+requires-python = ">=3.10"
+dependencies = []
+readme = "README.md"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
